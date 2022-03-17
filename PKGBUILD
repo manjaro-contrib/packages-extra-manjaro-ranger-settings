@@ -12,7 +12,6 @@ pkgdesc='Manjaro Linux bspwm settings'
 groups=('bspwm-manjaro')
 depends=('ranger'
         'poppler'
-        'atool'
         'python-ueberzug'
         'highlight'
         'nerd-fonts-terminus'
