@@ -2,8 +2,8 @@
 
 _pkgbase=manjaro-ranger-settings
 pkgname=manjaro-ranger-settings
-pkgver=20190513
-pkgrel=2
+pkgver=20220317
+pkgrel=1
 arch=('any')
 url="https://gitlab.manjaro.org/profiles-and-settings/$_pkgbase"
 _branch=master
