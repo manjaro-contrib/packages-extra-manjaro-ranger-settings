@@ -2,14 +2,13 @@
 
 _pkgbase=manjaro-ranger-settings
 pkgname=manjaro-ranger-settings
-pkgver=20221022
+pkgver=20230527
 pkgrel=1
 arch=('any')
 url="https://gitlab.manjaro.org/profiles-and-settings/$_pkgbase"
 _branch=master
 license=('GPL')
 pkgdesc='Manjaro Linux bspwm settings'
-groups=('bspwm-manjaro')
 depends=('ranger'
          'poppler'
          'python-ueberzug'
