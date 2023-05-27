@@ -1,14 +1,13 @@
 # Maintainer: Matti Hyttinen <matti@manjaro.org>
 
-_pkgbase=manjaro-ranger-settings
 pkgname=manjaro-ranger-settings
 pkgver=20230527
 pkgrel=1
 arch=('any')
-url="https://gitlab.manjaro.org/profiles-and-settings/$_pkgbase"
+url="https://gitlab.manjaro.org/profiles-and-settings/manjaro-ranger-settings"
 _branch=master
 license=('GPL')
-pkgdesc='Manjaro Linux bspwm settings'
+pkgdesc='Manjaro Linux ranger settings'
 depends=('ranger'
          'poppler'
          'python-ueberzug'
@@ -25,7 +24,7 @@ pkgver() {
 }
 
 package() {
-    cd $_pkgbase
+    cd manjaro-ranger-settings
     install -d $pkgdir/etc/skel/.config/
     cp -r ranger $pkgdir/etc/skel/.config/
 }
