@@ -5,8 +5,7 @@ pkgver=20230527
 pkgrel=1
 arch=('any')
 url="https://gitlab.manjaro.org/profiles-and-settings/manjaro-ranger-settings"
-_branch=master
-license=('GPL')
+license=('GPL-3.0-or-later')
 pkgdesc='Manjaro Linux ranger settings'
 depends=('ranger'
          'poppler'
@@ -16,7 +15,8 @@ depends=('ranger'
          'perl-image-exiftool'
          'mediainfo')
 makedepends=('git')
-source=("git+$url.git#branch=$_branch")
+_commit=58b7c1e28a510168ac1a258d73f7bf250a59d089  # branch/master
+source=("git+$url.git#commit=$_commit")
 sha256sums=('SKIP')
 
 pkgver() {
