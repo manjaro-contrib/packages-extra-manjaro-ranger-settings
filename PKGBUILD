@@ -1,7 +1,7 @@
 # Maintainer: Matti Hyttinen <matti@manjaro.org>
 
 pkgname=manjaro-ranger-settings
-pkgver=20230527
+pkgver=20240626
 pkgrel=1
 arch=('any')
 url="https://gitlab.manjaro.org/profiles-and-settings/manjaro-ranger-settings"
@@ -15,7 +15,7 @@ depends=('ranger'
          'perl-image-exiftool'
          'mediainfo')
 makedepends=('git')
-_commit=58b7c1e28a510168ac1a258d73f7bf250a59d089  # branch/master
+_commit=18c25aa46e83d499a5b2a58510d630d6c040799e  # branch/master
 source=("git+$url.git#commit=$_commit")
 sha256sums=('SKIP')
 
